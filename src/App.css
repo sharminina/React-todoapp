@@ -1,0 +1,90 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.todo-input {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 20px;
+  flex: 1;
+}
+
+.todo-input button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #0D47A1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.todo-input button:hover {
+  background-color: #0D47A1;
+  box-shadow: #42A5F5 0px 3px 8px;
+  transform: scale(1.05);
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  min-width: 200px; /* Set a minimum width for the list items */
+  box-shadow: rgba(69, 90, 100, 0.24) 0px 3px 8px;
+}
+.todo-list li p {
+  
+  margin-right: 10px;
+  color: white;
+  width: 60%;
+  overflow-wrap: break-word;
+  white-space: nowrap;
+  text-align: left;
+  
+  margin-left: 10px;
+}
+.todo-list li button {
+  background-color: rgb(183, 28, 28);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.todo-list li button:hover {
+  background-color: rgb(211, 47, 47);
+  box-shadow: rgb(66, 66, 66) 0px 3px 8px;
+  transform: scale(1.05);
+}
+
+.notask{
+  margin-top: 25px;
+}
